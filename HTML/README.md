@@ -1,1 +1,1 @@
-solutions of lession 1 exercises
+solutions of lession exercises
