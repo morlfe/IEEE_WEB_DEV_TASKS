@@ -1,1 +1,1 @@
-# IEEE_WEB_DEV_TASKS
+This repository contains tasks and assignments given under IEEE activities and are related to front end web design using HTML, CSS and JavaScript. It offers practical exercises and projects to improve your web design skills.
